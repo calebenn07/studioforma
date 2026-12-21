@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio Forma · Portfolio</title><meta name="description" content="Your garment on virtual models. Photos and videos for your store. Ask for a free look."><meta property="og:type" content="website"><meta property="og:title" content="Studio Forma · Portfolio"><meta property="og:description" content="Your garment on virtual models. Photos and videos for your store. Ask for a free look."><meta property="og:image" content="https://calebenn07.github.io/studioforma/og-en.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://calebenn07.github.io/studioforma/en/"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:,"><script data-goatcounter="https://studioforma.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>addEventListener("hashchange",()=>{window.goatcounter&&goatcounter.count&&goatcounter.count({path:location.pathname+location.hash})})</script></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio Forma · Portfolio</title><meta name="description" content="AI photos and films for fashion, architecture and advertising. Your garment on virtual models. Ask for a free look."><meta property="og:type" content="website"><meta property="og:title" content="Studio Forma · Portfolio"><meta property="og:description" content="AI photos and films for fashion, architecture and advertising. Your garment on virtual models. Ask for a free look."><meta property="og:image" content="https://calebenn07.github.io/studioforma/og-en.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://calebenn07.github.io/studioforma/en/"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:,"><script data-goatcounter="https://studioforma.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>addEventListener("hashchange",()=>{window.goatcounter&&goatcounter.count&&goatcounter.count({path:location.pathname+location.hash})})</script></head><body>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -283,6 +283,64 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .lb .prev{left:max(16px,env(safe-area-inset-left,0px));top:50%}
 .lb .next{right:max(16px,env(safe-area-inset-right,0px));top:50%}
 
+
+/* frentes: arquitetura e publicidade */
+.fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.frc{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#13201a;color:#f4f0ea;text-decoration:none}
+.frc video,.frc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.frc:hover video,.frc:hover img{transform:scale(1.04)}
+.frc::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,20,16,.82) 0%,rgba(12,20,16,.2) 55%,rgba(12,20,16,0) 75%)}
+.frc .fi{position:absolute;inset:auto 0 0 0;z-index:1;padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;gap:6px}
+.frc .fi span{font:400 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#a9d6b6}
+.frc .fi b{font:400 clamp(26px,2.6vw,38px)/1.05 var(--display)}
+.frc .fi i{font-style:normal;font-size:14px;color:rgba(244,240,234,.82)}
+@media (max-width:760px){.fr{grid-template-columns:1fr}.frc{aspect-ratio:16/10}}
+.xp .sub{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 32px;margin:clamp(48px,6vw,88px) 0 22px;padding-top:22px;border-top:1px solid var(--line)}
+.xp .sub h3{font:400 clamp(28px,3.2vw,44px)/1.05 var(--display)}
+.xp .sub h3 em{color:var(--bronze)}
+.xp .sub p{color:var(--mute);max-width:52ch}
+.xv{position:relative;display:block;width:100%;margin:0;padding:0;border:0;overflow:hidden;background:#13201a;color:#f4f0ea;cursor:pointer;text-align:left}
+.xv video,.xv img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.1,1)}
+.xv:hover video{transform:scale(1.03)}
+.xv::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,20,16,.74) 0%,rgba(12,20,16,0) 48%);pointer-events:none}
+.xv .xi{position:absolute;inset:auto 0 0 0;z-index:1;padding:clamp(12px,1.6vw,22px);display:flex;flex-direction:column;gap:5px}
+.xv .xi b{font:400 clamp(18px,1.8vw,26px)/1.1 var(--display)}
+.xv .xi span{font:400 10px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(244,240,234,.8)}
+.xv .pl{position:absolute;top:12px;right:12px;z-index:1;display:inline-flex;align-items:center;gap:7px;font:500 12px/1 var(--body);letter-spacing:.04em;padding:9px 12px;border-radius:999px;background:rgba(12,20,16,.5);backdrop-filter:blur(6px);border:1px solid rgba(244,240,234,.4)}
+.xv .pl::before{content:"";width:0;height:0;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.xv .cn{position:absolute;top:12px;left:12px;z-index:1;font:400 9px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(244,240,234,.92);color:#14211a;max-width:calc(100% - 140px)}
+.xfeat{aspect-ratio:16/9}
+.xwide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.xwide .xv{aspect-ratio:16/9}
+.xwide .xv.scope{aspect-ratio:16/9}
+.xvert{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.xvert.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.xvert .xv{aspect-ratio:9/16}
+.xvert .xv .pl{padding:8px;font-size:0;gap:0}
+@media (max-width:1000px){.xwide{grid-template-columns:1fr}.xvert.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.xvert,.xvert.five{grid-template-columns:repeat(2,minmax(0,1fr))}.xv .cn{max-width:calc(100% - 24px)}.xwide .xv .pl,.xfeat .pl{top:auto;bottom:auto}}
+.xlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:clamp(48px,6vw,88px)}
+.xlist>div{padding:26px 26px 8px 0;display:flex;flex-direction:column;gap:10px;min-width:0}
+.xlist>div+div{padding-left:26px;border-left:1px solid var(--line)}
+.xlist h3{font-size:clamp(24px,2.4vw,32px)}
+.xlist p{color:var(--mute)}
+@media (max-width:860px){.xlist{grid-template-columns:1fr}.xlist>div,.xlist>div+div{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}}
+.xend{margin-top:clamp(48px,6vw,88px);padding:clamp(28px,4vw,52px);background:#13201a;color:#eef1ec;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.xend h3{font:400 clamp(28px,3.4vw,46px)/1.08 var(--display);max-width:18ch}
+.xend h3 em{color:#a9d6b6}
+.xend .btn{border-color:#eef1ec;color:#13201a;background:#eef1ec}
+.xend .btn:hover{background:#1f5a3e;border-color:#1f5a3e;color:#fff}
+.xnote{margin-top:18px;font-size:13px;color:var(--mute);max-width:80ch}
+.xwide .xv .pl{padding:8px;font-size:0;gap:0}
+.xvert .xv{align-self:start;display:flex;flex-direction:column;justify-content:flex-start;aspect-ratio:auto;background:none;color:var(--bone)}
+.xvert .xv video{aspect-ratio:9/16;height:auto;background:#13201a}
+.xvert .xv::after{display:none}
+.xvert .xv .xi{position:static;padding:10px 0 0}
+.xvert .xv .xi span{color:var(--mute)}
+.xvert .xv:hover video{transform:none}
+.xvert .xv .pl{color:#f4f0ea}
+.lb-media.wide{height:auto;aspect-ratio:16/9;width:min(94vw,1500px);max-height:86vh}
+
 /* reveal: moves from a visible resting state */
 .rv{transition:transform 1s cubic-bezier(.2,.7,.1,1)}
 .rv.pre{transform:translateY(28px)}
@@ -417,6 +475,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <a href="#processo" data-i="nav1">Da peça ao vídeo</a>
       <a href="#portfolio" data-i="nav2">Portfólio</a>
       <a href="#campanhas" data-i="nav8">Campanhas</a>
+      <a href="#arquitetura" data-i="nav9">Arquitetura</a>
+      <a href="#publicidade" data-i="nav10">Publicidade</a>
       <a href="#modelos" data-i="nav3">Modelos</a>
       <a href="#servicos" data-i="nav7">Serviços</a>
       <a href="#pacotes" data-i="nav5">Pacotes</a>
@@ -475,6 +535,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       </div>
     </div>
   </div>
+
+  <section class="frentes" style="padding-top:clamp(40px,6vw,80px);padding-bottom:0">
+    <div class="wrap">
+      <div class="sec-head rv"><h2 data-i="xh0">Três <em>frentes</em></h2><p data-i="xh1">Moda, arquitetura e publicidade. A mesma direção de arte, feita com IA.</p></div>
+      <div class="fr rv">
+        <a class="frc" href="#portfolio"><video src="../media/x/abs04-t.mp4" poster="../media/x/abs04.jpg" muted loop playsinline preload="none"></video><span class="fi"><span data-i="xh2">Moda e e-commerce</span><b data-i="xh3">Sua peça na modelo</b><i data-i="xh4">Catálogo, lookbook e vídeo 9:16 →</i></span></a>
+        <a class="frc" href="#arquitetura"><video src="../media/x/mare-t.mp4" poster="../media/x/mare.jpg" muted loop playsinline preload="none"></video><span class="fi"><span data-i="xh5">Arquitetura e construtoras</span><b data-i="xh6">Renders que viram filme</b><i data-i="xh7">Filmes de lançamento e campanhas →</i></span></a>
+        <a class="frc" href="#publicidade"><video src="../media/x/renner-t.mp4" poster="../media/x/renner.jpg" muted loop playsinline preload="none"></video><span class="fi"><span data-i="xh8">Publicidade</span><b data-i="xh9">Comerciais com IA</b><i data-i="xh10">Filmes conceito e campanhas impossíveis →</i></span></a>
+      </div>
+    </div>
+  </section>
 
   <div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
 
@@ -616,6 +687,60 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <div class="bctas"><a class="btn solid" href="#servicos" data-i="bscta1">Ver serviços</a><a class="btn" href="#campanhas" data-i="bscta2">Todas as campanhas</a></div></div>
         <figure class=""><img src="../media/bs-cine-04-as-quatro.webp" alt="As quatro na quadra" loading="lazy" decoding="async" data-z></figure>
       </div>
+    </div>
+  </section>
+</div>
+<div class="page" data-page="arquitetura">
+  <section class="xp" id="arquitetura">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2 data-i="xa0">Arquitetura <em>&amp; construtoras</em></h2>
+        <p data-i="xa1">Seus renders viram filme. Animação de renders, filmes de lançamento e campanhas para construtoras, incorporadoras e escritórios de arquitetura, antes da obra ficar pronta.</p>
+      </div>
+      <button type="button" class="xv xfeat" data-full="../media/x/mare.mp4" data-wide="1"><video src="../media/x/mare-t.mp4" poster="../media/x/mare.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Residencial Maré</b><span data-i="xa2">Filme de lançamento · 75 s · 16:9 e 9:16</span></span></button>
+      <p class="xnote" data-i="xa3">Projeto conceito, com imagens ilustrativas. Tudo foi feito a partir de renders: sem drone, sem filmagem e sem esperar a obra.</p>
+      <div class="sub rv"><h3 data-i="xa4">Campanha <em>surreal</em></h3><p data-i="xa5">Quatro ideias impossíveis para apresentar um projeto: a casa que pousa, a obra que se constrói sozinha. As casas são fictícias.</p></div>
+      <div class="xvert rv" data-g="arq-s">
+        <button type="button" class="xv" data-full="../media/x/surreal1.mp4" data-wide="0"><video src="../media/x/surreal1-t.mp4" poster="../media/x/surreal1.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>A casa que pousou</b><span data-i="xa6">Helena · 17 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/surreal2.mp4" data-wide="0"><video src="../media/x/surreal2-t.mp4" poster="../media/x/surreal2.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Saiu da tela</b><span data-i="xa7">Rafael · 12 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/surreal3.mp4" data-wide="0"><video src="../media/x/surreal3-t.mp4" poster="../media/x/surreal3.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>A obra que se constrói</b><span data-i="xa8">Tomás · 17 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/surreal4.mp4" data-wide="0"><video src="../media/x/surreal4-t.mp4" poster="../media/x/surreal4.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>A casa que muda de realidade</b><span data-i="xa9">Aiko · 18 s</span></span></button>
+      </div>
+      <div class="xlist rv">
+        <div><span class="spec" data-i="xb0">A partir dos seus renders</span><h3 data-i="xb1">Animação de renders</h3><p data-i="xb2">As imagens que você já tem ganham câmera, luz do dia e gente vivendo o espaço.</p></div>
+        <div><span class="spec" data-i="xb3">30 a 90 s · 16:9 e 9:16</span><h3 data-i="xb4">Filme de lançamento</h3><p data-i="xb5">Roteiro, trilha, letterings e cartela final com a marca do empreendimento.</p></div>
+        <div><span class="spec" data-i="xb6">Reels e anúncios</span><h3 data-i="xb7">Cortes para corretores</h3><p data-i="xb8">Versões verticais curtas para Instagram, tráfego pago e WhatsApp da equipe de vendas.</p></div>
+      </div>
+      <div class="xend rv"><h3 data-i="xa10">Mande 1 render. <em>Devolvemos em vídeo.</em></h3><a class="btn xcta" data-wa="arq" href="#contato" data-i="xa11">Pedir orçamento</a></div>
+    </div>
+  </section>
+</div>
+<div class="page" data-page="publicidade">
+  <section class="xp" id="publicidade">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2 data-i="xp0">Publici<em>dade</em></h2>
+        <p data-i="xp1">Comerciais e filmes publicitários feitos com IA: roteiro, elenco, cenário e trilha, sem set e sem câmera. Do conceito ao filme pronto para TV, Reels e anúncio.</p>
+      </div>
+      <div class="xwide rv" data-g="pub-f">
+        <button type="button" class="xv scope" data-full="../media/x/renner.mp4" data-wide="1"><video src="../media/x/renner-t.mp4" poster="../media/x/renner.jpg" muted loop playsinline preload="none"></video><span class="cn" data-i="xcn">Filme conceito · sem vínculo oficial com a marca</span><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Renner · Réveillon</b><span data-i="xp2">Filme conceito · 30 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/havan.mp4" data-wide="1"><video src="../media/x/havan-t.mp4" poster="../media/x/havan.jpg" muted loop playsinline preload="none"></video><span class="cn" data-i="xcn">Filme conceito · sem vínculo oficial com a marca</span><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Havan · Natal</b><span data-i="xp3">Filme conceito · 30 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/sgB.mp4" data-wide="1"><video src="../media/x/sgB-t.mp4" poster="../media/x/sgB.jpg" muted loop playsinline preload="none"></video><span class="cn" data-i="xcn">Filme conceito · sem vínculo oficial com a marca</span><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>São Geraldo · Verão</b><span data-i="xp4">Filme conceito · 20 s</span></span></button>
+      </div>
+      <p class="xnote" data-i="xp5">Filmes conceito criados pelo Studio Forma para mostrar o que dá para fazer. Não são campanhas oficiais e não têm vínculo com as marcas citadas.</p>
+      <div class="sub rv"><h3 data-i="xp6">Publicidade <em>absurda</em></h3><p data-i="xp7">A nossa série de campanhas impossíveis, com as modelos virtuais do Studio Forma. Cada vídeo é uma ideia, com fala e legenda.</p></div>
+      <div class="xvert five rv" data-g="pub-a">
+        <button type="button" class="xv" data-full="../media/x/abs04.mp4" data-wide="0"><video src="../media/x/abs04-t.mp4" poster="../media/x/abs04.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>A bolsa do tamanho de um prédio</b><span data-i="xp8">Lívia · 19 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs02.mp4" data-wide="0"><video src="../media/x/abs02-t.mp4" poster="../media/x/abs02.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Quebrando a parede</b><span data-i="xp9">Lívia · 21 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs03.mp4" data-wide="0"><video src="../media/x/abs03-t.mp4" poster="../media/x/abs03.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Apocalipse fashion</b><span data-i="xp10">Helena · 21 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs05.mp4" data-wide="0"><video src="../media/x/abs05-t.mp4" poster="../media/x/abs05.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Saiu do quadro</b><span data-i="xp11">Alice · 19 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs08.mp4" data-wide="0"><video src="../media/x/abs08-t.mp4" poster="../media/x/abs08.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Passarela no oceano</b><span data-i="xp12">Alice e Camila · 19 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs07.mp4" data-wide="0"><video src="../media/x/abs07-t.mp4" poster="../media/x/abs07.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Chuva de roupas</b><span data-i="xp13">Camila · 19 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs06.mp4" data-wide="0"><video src="../media/x/abs06-t.mp4" poster="../media/x/abs06.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Reunião nas nuvens</b><span data-i="xp14">Elenco · 23 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/abs01.mp4" data-wide="0"><video src="../media/x/abs01-t.mp4" poster="../media/x/abs01.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>O manequim contratado</b><span data-i="xp15">22 s</span></span></button>
+        <button type="button" class="xv" data-full="../media/x/casting.mp4" data-wide="0"><video src="../media/x/casting-t.mp4" poster="../media/x/casting.jpg" muted loop playsinline preload="none"></video><span class="pl" data-i="xpl">Assistir com som</span><span class="xi"><b>Casting impossível</b><span data-i="xp16">Elenco · 22 s</span></span></button>
+      </div>
+      <div class="xend rv"><h3 data-i="xp17">Sua marca merece <em>uma ideia impossível.</em></h3><a class="btn xcta" data-wa="pub" href="#contato" data-i="xp18">Pedir orçamento</a></div>
     </div>
   </section>
 </div>
@@ -860,7 +985,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>
 const T={
  pt:{},
- en:{g0:"Packages and prices",g1:"First, tell us <em>who you are</em>",g2:"Leave your name and email to see the packages, the prices and build your quote. It takes 10 seconds.",g3:"Your name",g4:"Your email",g5:"Store Instagram (optional)",g6:"See packages and prices",g7:"We only use your details to talk to you about your request. No spam.",g8:"Please check your name and email.",gf0:"Free test",gf1:"Your <em>free</em> look",gf2:"Leave your name and email. Then send a photo of the garment on a mannequin and get a finished look, free of charge.",gf3:"Request my free look",cpg2:"Concept campaign · Tennis fashion",cpgo:"Enter the campaign →",cpsoon:"Next campaign coming soon",bsback:"← Campaigns",bsissue:"Nº 01 · Concept campaign · Premium tennis fashion",bsl1:"The break as a concept",bsl2:"A full outdoor campaign",bsl3:"Four models, one court",bsi1:"Letter",bsi2:"Process",bsi3:"Lookbook",bsi4:"Concept",bsi5:"Details",bsi6:"In motion",bsi7:"Wide shot",bsk1:"Studio letter",bsh1:"Between one set <em>and the next</em>",bsc1:"Every match has a moment nobody photographs: the towel around the neck, the wooden bench, the breath settling down. That break is what we chose as the campaign.",bsc2:"Between Sets is a fictional premium activewear brand, created by us to show one simple thing: we can take any concept off the page and turn it into a complete outdoor campaign, with location, cast, light and the language of cinema.",bsc3:"In the sections below, instead of selling garments, we show how we think. What guided each choice, why the color is so restrained, why nobody looks at the camera.",bsf1:"Game over. The frame that sums up the campaign: nobody posing, everyone present.",bsk2:"How we made it",bsh2:"From concept <em>to frame</em>",bsc4:"A campaign does not start with the photo. It starts with an idea that has to survive every step. These six decisions kept Between Sets consistent from the first sketch to the last frame.",bss0t:"The idea",bss0p:"Avoid the cliché of maximum effort. The brand lives in the break, in the body that rests and gets ready. Hence the name.",bss1t:"The location",bss1p:"A real court, with a green fence, trees and a players’ bench. It is the fixed set of the whole campaign, from lookbook to film.",bss2t:"The cast",bss2p:"Four models with their own identity, consistent in every photo: Aiko, Iara, Alice and Lívia. One look each.",bss3t:"The color",bss3p:"A palette taken from a single reference: dusty court blue, wine, moss green and off-white. Low saturation, cool shadows, no golden sun.",bss4t:"The camera",bss4p:"Every image is treated as a film frame shot on large-format stock. Visible grain, motion blur and an anamorphic lens.",bss5t:"The rhythm",bss5p:"Lookbook to show the clothes, concept to tell the story and detail shots to pause, like in a magazine.",bsf2:"Detail, concept and detail. The detail gives the main image room to breathe.",bsh3:"Four looks, <em>four models</em>",bsc5:"In the lookbook the garment is the lead, so the camera slows down: open light, simple poses and the same court behind. The grain stays, so the photo never loses human skin.",bsdp:"Pieces",bsdc:"Shoes",bsdl:"Shots",bsdl2:"Front, back, half body and walking",bslat:"Jacket and pleats",bslap:"Off-white jacket with green piping and a moss-green pleated skirt. Open light and simple poses, so the outfit reads in full.",bslaa:"Off-white jacket with green piping, moss-green pleated skirt",bslab:"White leather sneakers, ribbed socks with two green stripes",bslbt:"Club stripes",bslbp:"A striped polo that recalls old tennis clubs, with a plain skirt for balance. The green stripes echo the fence and the socks, and the piece reads from afar.",bslba:"Off-white knit polo with bottle-green stripes, white skirt with side pleat",bslbb:"White leather sneakers, ribbed socks with green stripes",bslct:"Blue knit",bslcp:"The only strong blue in the campaign is in the clothes, not the sky. The knit sweater brings the court color to the body, and the white collar gives it a club feel.",bslca:"Blue knit sweater with white collar, white pleated skirt",bslcb:"White leather sneakers, ribbed socks with green stripes",bsldt:"Court dress",bsldp:"One piece, shoulder to knee. The white dress with zipper and green piping is the cleanest look in the campaign, so it gets the simplest framing.",bslda:"Sleeveless white dress with front zipper and green piping",bsldb:"White leather sneakers, ribbed socks with green stripes",bsk4:"Eight film scenes",bsh4:"The game <em>nobody sees</em>",bsc6:"In the concept shots the garment leaves the center and the story comes in. Each image was thought of as a frame torn from a feature film: someone moving, nobody posing, the camera arriving a second late.",bsf3:"Real movement, real blur. The blur is part of the clothes in action.",bsf4:"Bench, net and sprint. Two pauses and a run, in the same overcast afternoon light.",bsq:"“If someone looks at the camera, the scene is over.”",bsf5:"The pairs. Each outfit stays readable even when the scene is about friendship.",bsf6:"Aiko and Alice. The cover image, here in the context of the series.",bsk5:"Detail as a pause",bsh5:"Six <em>details</em>",bsc7:"A campaign of only models tires the eye. The detail shots have no faces: the ball on the line, the basket, the empty bench. They give rhythm, become transitions in the film and reinforce the location without repeating anyone.",bsf7:"Bench, hand, basket, net, ball and feet.",bsk6:"The campaign moves",bsh6:"From frame <em>to film</em>",bsc8:"Every approved photo becomes the first frame of a short video. The movement is restrained on purpose: a step, a turn of the head, the wind in the skirt. The film look stays the same.",bsc9:"This material becomes the main campaign film and one video per model, ready for Reels, website and launch.",bsf8:"Five-second clips of each model and of the campaign film.",bsk7:"Cinema format",bsh7:"Wide <em>shot</em>",bsc10:"The same scenes, now in cinema format. The framing for website banners, video covers and out-of-home media, with room for the location to tell its part.",bsf9:"Arrival, prep, pause, conversation and the end. A whole afternoon in six frames.",bsk8:"Your concept, your campaign",bsh8:"The brand is fictional. <em>The method is real.</em>",bsc11:"Between Sets was created from scratch to show what we deliver for real brands. We swap the court for a beach, studio, street or mountain, and tennis for any collection. The process is the same.",bsu1:"Concept, location and art direction",bsu2:"Consistent cast across every image",bsu3:"Lookbook for e-commerce",bsu4:"Concept photos and cinema-format scenes",bsu5:"Short videos and a campaign film",bscta1:"See services",bscta2:"All campaigns",nav8:"Campaigns",cbt:"Concept campaign · Nº 01",cbp:"A tennis brand that does not exist, shot on a court that does. Created from scratch by Studio Forma.",cbg:"See the campaign →",cpt:"Cam<em>paigns</em>",cpp:"Concept campaigns Studio Forma creates from scratch: brand, set, models and art direction. Each one shows how far a collection can go with AI.",cpg:"Concept campaign",cpd:"Premium tennis wear on an outdoor court, with Aiko, Iara, Alice and Lívia. Shot like a film frame: grain, late-afternoon light and restrained color.",cpn:"The brand is fictional. Court, models and clothes were created with AI by Studio Forma.",nav1:"Garment to video",nav2:"Portfolio",nav3:"Models",nav4:"Contact",
+ en:{nav9:"Architecture",nav10:"Advertising",xpl:"Watch with sound",xcn:"Concept film · not affiliated with the brand",xa0:"Architecture <em>&amp; developers</em>",xa1:"Your renders become a film. Render animation, launch films and campaigns for developers, builders and architecture studios, before the building is finished.",xa2:"Launch film · 75 s · 16:9 and 9:16",xa3:"Concept project with illustrative images. Everything was made from renders: no drone, no shoot and no waiting for the build.",xa4:"Surreal <em>campaign</em>",xa5:"Four impossible ideas to present a project: the house that lands, the building that builds itself. The houses are fictional.",xa6:"Helena · 17 s",xa7:"Rafael · 12 s",xa8:"Tomás · 17 s",xa9:"Aiko · 18 s",xb0:"From your renders",xb1:"Render animation",xb2:"The images you already have get camera moves, daylight and people living in the space.",xb3:"30 to 90 s · 16:9 and 9:16",xb4:"Launch film",xb5:"Script, music, lettering and an end card with the development's brand.",xb6:"Reels and ads",xb7:"Cuts for sales teams",xb8:"Short vertical versions for Instagram, paid ads and the sales team's WhatsApp.",xa10:"Send us 1 render. <em>We send back a film.</em>",xa11:"Ask for a quote",xp0:"Adverti<em>sing</em>",xp1:"Commercials and ad films made with AI: script, cast, set and music, with no set and no camera. From concept to a film ready for TV, Reels and ads.",xp2:"Concept film · 30 s",xp3:"Concept film · 30 s",xp4:"Concept film · 20 s",xp5:"Concept films made by Studio Forma to show what is possible. They are not official campaigns and have no affiliation with the brands shown.",xp6:"Absurd <em>advertising</em>",xp7:"Our series of impossible campaigns, starring Studio Forma's virtual models. One idea per video, with dialogue and subtitles (in Portuguese).",xp8:"Lívia · 19 s",xp9:"Lívia · 21 s",xp10:"Helena · 21 s",xp11:"Alice · 19 s",xp12:"Alice and Camila · 19 s",xp13:"Camila · 19 s",xp14:"Cast · 23 s",xp15:"22 s",xp16:"Cast · 22 s",xp17:"Your brand deserves <em>an impossible idea.</em>",xp18:"Ask for a quote",xh0:"Three <em>fronts</em>",xh1:"Fashion, architecture and advertising. The same art direction, made with AI.",xh2:"Fashion and e-commerce",xh3:"Your garment on a model",xh4:"Catalog, lookbook and 9:16 video →",xh5:"Architecture and developers",xh6:"Renders that become films",xh7:"Launch films and campaigns →",xh8:"Advertising",xh9:"Commercials made with AI",xh10:"Concept films and impossible campaigns →",g0:"Packages and prices",g1:"First, tell us <em>who you are</em>",g2:"Leave your name and email to see the packages, the prices and build your quote. It takes 10 seconds.",g3:"Your name",g4:"Your email",g5:"Store Instagram (optional)",g6:"See packages and prices",g7:"We only use your details to talk to you about your request. No spam.",g8:"Please check your name and email.",gf0:"Free test",gf1:"Your <em>free</em> look",gf2:"Leave your name and email. Then send a photo of the garment on a mannequin and get a finished look, free of charge.",gf3:"Request my free look",cpg2:"Concept campaign · Tennis fashion",cpgo:"Enter the campaign →",cpsoon:"Next campaign coming soon",bsback:"← Campaigns",bsissue:"Nº 01 · Concept campaign · Premium tennis fashion",bsl1:"The break as a concept",bsl2:"A full outdoor campaign",bsl3:"Four models, one court",bsi1:"Letter",bsi2:"Process",bsi3:"Lookbook",bsi4:"Concept",bsi5:"Details",bsi6:"In motion",bsi7:"Wide shot",bsk1:"Studio letter",bsh1:"Between one set <em>and the next</em>",bsc1:"Every match has a moment nobody photographs: the towel around the neck, the wooden bench, the breath settling down. That break is what we chose as the campaign.",bsc2:"Between Sets is a fictional premium activewear brand, created by us to show one simple thing: we can take any concept off the page and turn it into a complete outdoor campaign, with location, cast, light and the language of cinema.",bsc3:"In the sections below, instead of selling garments, we show how we think. What guided each choice, why the color is so restrained, why nobody looks at the camera.",bsf1:"Game over. The frame that sums up the campaign: nobody posing, everyone present.",bsk2:"How we made it",bsh2:"From concept <em>to frame</em>",bsc4:"A campaign does not start with the photo. It starts with an idea that has to survive every step. These six decisions kept Between Sets consistent from the first sketch to the last frame.",bss0t:"The idea",bss0p:"Avoid the cliché of maximum effort. The brand lives in the break, in the body that rests and gets ready. Hence the name.",bss1t:"The location",bss1p:"A real court, with a green fence, trees and a players’ bench. It is the fixed set of the whole campaign, from lookbook to film.",bss2t:"The cast",bss2p:"Four models with their own identity, consistent in every photo: Aiko, Iara, Alice and Lívia. One look each.",bss3t:"The color",bss3p:"A palette taken from a single reference: dusty court blue, wine, moss green and off-white. Low saturation, cool shadows, no golden sun.",bss4t:"The camera",bss4p:"Every image is treated as a film frame shot on large-format stock. Visible grain, motion blur and an anamorphic lens.",bss5t:"The rhythm",bss5p:"Lookbook to show the clothes, concept to tell the story and detail shots to pause, like in a magazine.",bsf2:"Detail, concept and detail. The detail gives the main image room to breathe.",bsh3:"Four looks, <em>four models</em>",bsc5:"In the lookbook the garment is the lead, so the camera slows down: open light, simple poses and the same court behind. The grain stays, so the photo never loses human skin.",bsdp:"Pieces",bsdc:"Shoes",bsdl:"Shots",bsdl2:"Front, back, half body and walking",bslat:"Jacket and pleats",bslap:"Off-white jacket with green piping and a moss-green pleated skirt. Open light and simple poses, so the outfit reads in full.",bslaa:"Off-white jacket with green piping, moss-green pleated skirt",bslab:"White leather sneakers, ribbed socks with two green stripes",bslbt:"Club stripes",bslbp:"A striped polo that recalls old tennis clubs, with a plain skirt for balance. The green stripes echo the fence and the socks, and the piece reads from afar.",bslba:"Off-white knit polo with bottle-green stripes, white skirt with side pleat",bslbb:"White leather sneakers, ribbed socks with green stripes",bslct:"Blue knit",bslcp:"The only strong blue in the campaign is in the clothes, not the sky. The knit sweater brings the court color to the body, and the white collar gives it a club feel.",bslca:"Blue knit sweater with white collar, white pleated skirt",bslcb:"White leather sneakers, ribbed socks with green stripes",bsldt:"Court dress",bsldp:"One piece, shoulder to knee. The white dress with zipper and green piping is the cleanest look in the campaign, so it gets the simplest framing.",bslda:"Sleeveless white dress with front zipper and green piping",bsldb:"White leather sneakers, ribbed socks with green stripes",bsk4:"Eight film scenes",bsh4:"The game <em>nobody sees</em>",bsc6:"In the concept shots the garment leaves the center and the story comes in. Each image was thought of as a frame torn from a feature film: someone moving, nobody posing, the camera arriving a second late.",bsf3:"Real movement, real blur. The blur is part of the clothes in action.",bsf4:"Bench, net and sprint. Two pauses and a run, in the same overcast afternoon light.",bsq:"“If someone looks at the camera, the scene is over.”",bsf5:"The pairs. Each outfit stays readable even when the scene is about friendship.",bsf6:"Aiko and Alice. The cover image, here in the context of the series.",bsk5:"Detail as a pause",bsh5:"Six <em>details</em>",bsc7:"A campaign of only models tires the eye. The detail shots have no faces: the ball on the line, the basket, the empty bench. They give rhythm, become transitions in the film and reinforce the location without repeating anyone.",bsf7:"Bench, hand, basket, net, ball and feet.",bsk6:"The campaign moves",bsh6:"From frame <em>to film</em>",bsc8:"Every approved photo becomes the first frame of a short video. The movement is restrained on purpose: a step, a turn of the head, the wind in the skirt. The film look stays the same.",bsc9:"This material becomes the main campaign film and one video per model, ready for Reels, website and launch.",bsf8:"Five-second clips of each model and of the campaign film.",bsk7:"Cinema format",bsh7:"Wide <em>shot</em>",bsc10:"The same scenes, now in cinema format. The framing for website banners, video covers and out-of-home media, with room for the location to tell its part.",bsf9:"Arrival, prep, pause, conversation and the end. A whole afternoon in six frames.",bsk8:"Your concept, your campaign",bsh8:"The brand is fictional. <em>The method is real.</em>",bsc11:"Between Sets was created from scratch to show what we deliver for real brands. We swap the court for a beach, studio, street or mountain, and tennis for any collection. The process is the same.",bsu1:"Concept, location and art direction",bsu2:"Consistent cast across every image",bsu3:"Lookbook for e-commerce",bsu4:"Concept photos and cinema-format scenes",bsu5:"Short videos and a campaign film",bscta1:"See services",bscta2:"All campaigns",nav8:"Campaigns",cbt:"Concept campaign · Nº 01",cbp:"A tennis brand that does not exist, shot on a court that does. Created from scratch by Studio Forma.",cbg:"See the campaign →",cpt:"Cam<em>paigns</em>",cpp:"Concept campaigns Studio Forma creates from scratch: brand, set, models and art direction. Each one shows how far a collection can go with AI.",cpg:"Concept campaign",cpd:"Premium tennis wear on an outdoor court, with Aiko, Iara, Alice and Lívia. Shot like a film frame: grain, late-afternoon light and restrained color.",cpn:"The brand is fictional. Court, models and clothes were created with AI by Studio Forma.",nav1:"Garment to video",nav2:"Portfolio",nav3:"Models",nav4:"Contact",
   kicker:"Visual storytelling with artificial intelligence",h1a:"Your garment,",h1b:"styled and",h1c:"<em>in motion.</em>",
   lede:"Catalog photos and vertical videos featuring Studio Forma's virtual models, made from the clothes you already sell. Ready for your store, Reels and TikTok.",
   m1:"On-model photos",m2:"9:16 video",m3:"Lookbook",
@@ -1001,8 +1126,8 @@ function renderStrip(){
 // lightbox
 let lbi=0;
 function openLb(i){lbi=i;showLb();$("#lb").hidden=false;document.body.style.overflow="hidden";$("#lb-x").focus()}
-function showLb(){const it=visible[lbi];$("#lb-media").innerHTML=it.type==="video"?`<video src="${it.src}" autoplay muted loop playsinline controls></video>`:`<img src="${it.src}" alt="">`}
-function closeLb(){$("#lb").hidden=true;$("#lb-media").innerHTML="";document.body.style.overflow=""}
+function showLb(){const it=visible[lbi],b=$("#lb-media");b.classList.toggle("wide",!!it.wide);b.innerHTML=it.type==="video"?`<video src="${it.src}"${it.poster?` poster="${it.poster}"`:""} autoplay ${it.snd?"":"muted "}loop playsinline controls></video>`:`<img src="${it.src}" alt="">`}
+function closeLb(){$("#lb").hidden=true;$("#lb-media").innerHTML="";$("#lb-media").classList.remove("wide");document.body.style.overflow=""}
 $("#lb-x").onclick=closeLb;
 $("#lb-prev").onclick=()=>{lbi=(lbi-1+visible.length)%visible.length;showLb()};
 $("#lb-next").onclick=()=>{lbi=(lbi+1)%visible.length;showLb()};
@@ -1011,7 +1136,7 @@ document.addEventListener("keydown",e=>{if($("#lb").hidden)return;if(e.key==="Es
 
 // play grid videos only while on screen
 io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload="auto";v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
-document.querySelectorAll(".bsx video,#flow video").forEach(v=>io.observe(v));
+document.querySelectorAll(".bsx video,#flow video,.xv video,.frc video").forEach(v=>io.observe(v));
 
 // gentle reveal; elements stay visible, they only drift into place
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1107,7 +1232,7 @@ document.querySelectorAll(".pc").forEach(b=>b.onclick=()=>{Q.cc.value=Math.max(0
 Q.cc.addEventListener("input",calc);
 
 // one section per page, routed on the hash
-const PAGES=["inicio","processo","portfolio","campanhas","between-sets","modelos","servicos","pacotes","orcamento","contato"];
+const PAGES=["inicio","processo","portfolio","campanhas","arquitetura","publicidade","between-sets","modelos","servicos","pacotes","orcamento","contato"];
 function route(){
   const h=(location.hash||"#inicio").slice(1);
   if(h.startsWith("bs-")){const t=document.getElementById(h);if(t&&!document.querySelector('[data-page="between-sets"]').hidden){t.scrollIntoView({behavior:"smooth"});return}}
@@ -1234,5 +1359,20 @@ btn.onclick=async()=>{
 // campaign feed: tap a photo to open it in the same full-screen viewer as the portfolio
 (function(){const t=document.querySelector(".top"),sz=()=>{if(t)document.documentElement.style.setProperty("--toph",t.offsetHeight+"px")};sz();addEventListener("resize",sz);const r=document.querySelector(".bsx");if(!r)return;const imgs=[...r.querySelectorAll("img[data-z]")],items=imgs.map(i=>({type:"image",src:i.getAttribute("src")}));
 r.addEventListener("click",e=>{const i=imgs.indexOf(e.target);if(i<0)return;visible=items;openLb(i)})})();
+
+// frentes: teaser tiles open the full film, with sound, in the viewer
+(function(){
+const br=typeof CUR==="undefined"||CUR==="brl";
+const WA={arq:"Olá! Quero um orçamento de vídeo para arquitetura / construtora.",pub:"Olá! Quero um orçamento de filme publicitário com IA."};
+document.querySelectorAll(".xcta").forEach(a=>{
+  if(br){a.href="https://wa.me/5585991081868?text="+encodeURIComponent(WA[a.dataset.wa]);a.target="_blank";a.rel="noopener"}
+  else a.href="mailto:calebenogueirastudioforma@gmail.com?subject="+encodeURIComponent(a.dataset.wa==="arq"?"Architecture film quote":"Ad film quote");
+});
+document.querySelectorAll(".xp").forEach(sec=>{
+  const tiles=[...sec.querySelectorAll(".xv")];
+  const items=tiles.map(t=>({type:"video",src:t.dataset.full,poster:t.querySelector("video").getAttribute("poster"),wide:t.dataset.wide==="1",snd:true}));
+  tiles.forEach((t,i)=>t.addEventListener("click",()=>{tiles.forEach(x=>{const v=x.querySelector("video");v&&v.pause()});visible=items;openLb(i)}));
+});
+})();
 </script>
 </body></html>
